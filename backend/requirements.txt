@@ -3,3 +3,5 @@ flask_sqlalchemy
 werkzeug
 flask-cors
 pymysql
+cryptography
+python
